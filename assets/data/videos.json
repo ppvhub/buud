@@ -1,7 +1,187 @@
 {
   "version": "1.3",
-  "updated": "2026-12-04T17:53:23.129230+00:00",
+  "updated": "2026-12-05T00:18:01.769331+00:00",
   "videos": [
+    {
+      "id": "video1457",
+      "title": "AC Tape",
+      "thumb": "assets/thumb/video1457.webp",
+      "views": "165.1K",
+      "duration": "5:05",
+      "video": {
+        "provider": "videy",
+        "encrypted": "bSlaG3dYJCoJYDU2UHc7Ql1RWCg9KS12N1c6dhgPR0E4LSA=",
+        "iv": "HYL1457YY3YXO",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "19973",
+        "url": "https://baddiehub.com/ac-tape/",
+        "date": "2021-12-08T13:24:00+00:00"
+      }
+    },
+    {
+      "id": "video1458",
+      "title": "Solo",
+      "thumb": "assets/thumb/video1458.webp",
+      "views": "314.4K",
+      "duration": "2:34",
+      "video": {
+        "provider": "videy",
+        "encrypted": "Zj9VG2BeIDYbHCs4K3wtTV1RWCg9KVFoOSwxYBcPR0E4LSA=",
+        "iv": "HYL1458ORHWF3",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "19970",
+        "url": "https://baddiehub.com/solo-2/",
+        "date": "2021-12-08T13:21:27+00:00"
+      }
+    },
+    {
+      "id": "video1459",
+      "title": "Plug Talk",
+      "thumb": "assets/thumb/video1459.webp",
+      "views": "575.1K",
+      "duration": "33:52",
+      "video": {
+        "provider": "videy",
+        "encrypted": "eERaFwdgVjk1GG1fWS8aVUxdUVgoPSkgHFgoVxgWD0dBOC0g",
+        "iv": "HYL145974L62B",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "19942",
+        "url": "https://baddiehub.com/plug-talk/",
+        "date": "2021-12-07T14:02:07+00:00"
+      }
+    },
+    {
+      "id": "video1460",
+      "title": "Wet Wet",
+      "thumb": "assets/thumb/video1460.webp",
+      "views": "594.0K",
+      "duration": "15:36",
+      "video": {
+        "provider": "videy",
+        "encrypted": "cig0HkJRZjg8H24hICV2O0VeUVgoPSkjYiEiO3YfDEdBOC0g",
+        "iv": "HYL1460YXFOLA",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "19951",
+        "url": "https://baddiehub.com/wet-wet-2/",
+        "date": "2021-12-07T14:01:39+00:00"
+      }
+    },
+    {
+      "id": "video1461",
+      "title": "Daleesha",
+      "thumb": "assets/thumb/video1461.webp",
+      "views": "862.2K",
+      "duration": "4:54",
+      "video": {
+        "provider": "videy",
+        "encrypted": "eiYqfRpZRVFUIDgMfyM5JH0wRF5RWCg9KTJgOCMwfR4MR0E4LSA=",
+        "iv": "HYL1461RSGVNP",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "19957",
+        "url": "https://baddiehub.com/daleesha-3/",
+        "date": "2021-12-07T13:40:12+00:00"
+      }
+    },
+    {
+      "id": "video1462",
+      "title": "Mali J",
+      "thumb": "assets/thumb/video1462.webp",
+      "views": "638.0K",
+      "duration": "3:07",
+      "video": {
+        "provider": "videy",
+        "encrypted": "YyFbHHxYUAELHH07OzR/VEdeUVgoPSkweDozMhkdDEdBOC0g",
+        "iv": "HYL14626QWTVR",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "19954",
+        "url": "https://baddiehub.com/mali-j/",
+        "date": "2021-12-07T13:39:02+00:00"
+      }
+    },
+    {
+      "id": "video1463",
+      "title": "Qweenie",
+      "thumb": "assets/thumb/video1463.webp",
+      "views": "866.6K",
+      "duration": "12:55",
+      "video": {
+        "provider": "videy",
+        "encrypted": "ASMkHWFaVCkuGW47XFZ9K0ZeUVgoPSkjeF1RMGYcDEdBOC0g",
+        "iv": "HYL1463IS53VA",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "19948",
+        "url": "https://baddiehub.com/qweenie/",
+        "date": "2021-12-07T13:35:51+00:00"
+      }
+    },
+    {
+      "id": "video1464",
+      "title": "Connell Tape",
+      "thumb": "assets/thumb/video1464.webp",
+      "views": "193.6K",
+      "duration": "5:35",
+      "video": {
+        "provider": "videy",
+        "encrypted": "eCkhZlhaUV8iNgsYPyM6YipBXlFYKD0pVXwiPS9nGwxHQTgtIA==",
+        "iv": "HYL1464HLYLR7",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "19945",
+        "url": "https://baddiehub.com/connell-tape-2/",
+        "date": "2021-12-07T13:34:11+00:00"
+      }
+    },
+    {
+      "id": "video1465",
+      "title": "KMHoney Tape",
+      "thumb": "assets/thumb/video1465.webp",
+      "views": "758.6K",
+      "duration": "5:04",
+      "video": {
+        "provider": "videy",
+        "encrypted": "AUZZHwQUA2UkJCRmIUBeUVgoPSkoZyUjK2waDEdBOC0g",
+        "iv": "HYL1465CHGKIJ",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "19936",
+        "url": "https://baddiehub.com/kmhoney-tape/",
+        "date": "2021-12-06T13:15:43+00:00"
+      }
+    },
+    {
+      "id": "video1466",
+      "title": "Jasmine Tape",
+      "thumb": "assets/thumb/video1466.webp",
+      "views": "260.3K",
+      "duration": "9:20",
+      "video": {
+        "provider": "videy",
+        "encrypted": "ZCciGEZXYFw/OAJ7OD80YVRDXlFYKD0pNns+MywZGQxHQTgtIA==",
+        "iv": "HYL14666OWPUT",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "19929",
+        "url": "https://baddiehub.com/jasmine-tape/",
+        "date": "2021-12-06T13:14:34+00:00"
+      }
+    },
     {
       "id": "video1447",
       "title": "Nicki",
