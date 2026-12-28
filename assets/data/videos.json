@@ -1,7 +1,187 @@
 {
   "version": "1.3",
-  "updated": "2026-12-28T10:20:07.411627+00:00",
+  "updated": "2026-12-28T20:57:16.510134+00:00",
   "videos": [
+    {
+      "id": "video1814",
+      "title": "KPTheGoat",
+      "thumb": "assets/thumb/video1814.webp",
+      "views": "700.4K",
+      "duration": "30:19",
+      "video": {
+        "provider": "videy",
+        "encrypted": "eUYrGgFdWTgpI2sgWC4YJEFZXVgoPSkmY1kpVWkbC0tBOC0g",
+        "iv": "HYL1814F6M7MD",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "78391",
+        "url": "https://baddiehub.com/kpthegoat-8/",
+        "date": "2026-12-28T15:28:21+00:00"
+      }
+    },
+    {
+      "id": "video1815",
+      "title": "Alaja",
+      "thumb": "assets/thumb/video1815.webp",
+      "views": "822.7K",
+      "duration": "11:00",
+      "video": {
+        "provider": "videy",
+        "encrypted": "dj4nGwMBAHhgeWU/OCFgKEBZXVgoPSkofDkmLWUaC0tBOC0g",
+        "iv": "HYL1815JNBWRJ",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "78388",
+        "url": "https://baddiehub.com/alaja/",
+        "date": "2026-12-28T15:28:15+00:00"
+      }
+    },
+    {
+      "id": "video1816",
+      "title": "Kori Rain",
+      "thumb": "assets/thumb/video1816.webp",
+      "views": "156.4K",
+      "duration": "3:31",
+      "video": {
+        "provider": "videy",
+        "encrypted": "AkFVH38yO383LlFpVUNZXVgoPSkydC9WJBgZC0tBOC0g",
+        "iv": "HYL18167G2AZP",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "78385",
+        "url": "https://baddiehub.com/kori-rain-16/",
+        "date": "2026-12-28T15:28:10+00:00"
+      }
+    },
+    {
+      "id": "video1817",
+      "title": "Eat Pinky",
+      "thumb": "assets/thumb/video1817.webp",
+      "views": "532.5K",
+      "duration": "6:38",
+      "video": {
+        "provider": "videy",
+        "encrypted": "AjorGQALAHxofGwmNVVkJEJZXVgoPSkhZTRSKWkYC0tBOC0g",
+        "iv": "HYL1817FJ6ZKC",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "78382",
+        "url": "https://baddiehub.com/eat-pinky-10/",
+        "date": "2026-12-28T15:28:04+00:00"
+      }
+    },
+    {
+      "id": "video1818",
+      "title": "PR Lexxy",
+      "thumb": "assets/thumb/video1818.webp",
+      "views": "520.5K",
+      "duration": "2:08",
+      "video": {
+        "provider": "videy",
+        "encrypted": "ezc6FgAPAn5se2U1PCxpNU1ZXVgoPSkodj0rJHgXC0tBOC0g",
+        "iv": "HYL1818WGOSXJ",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "78379",
+        "url": "https://baddiehub.com/pr-lexxy-12/",
+        "date": "2026-12-28T15:27:59+00:00"
+      }
+    },
+    {
+      "id": "video1819",
+      "title": "kktbg",
+      "thumb": "assets/thumb/video1819.webp",
+      "views": "263.1K",
+      "duration": "15:58",
+      "video": {
+        "provider": "videy",
+        "encrypted": "YyU+FwEABHVgcWtaLjR7MUxZXVgoPSkmGS8zNnwWC0tBOC0g",
+        "iv": "HYL1819SUWA7D",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "78376",
+        "url": "https://baddiehub.com/kktbg-17/",
+        "date": "2026-12-28T15:27:55+00:00"
+      }
+    },
+    {
+      "id": "video1820",
+      "title": "snowinnhouston",
+      "thumb": "assets/thumb/video1820.webp",
+      "views": "434.5K",
+      "duration": "3:08",
+      "video": {
+        "provider": "videy",
+        "encrypted": "f0YmHgQIBnVocGAqKSgYKUVaXVgoPSktaSgvVWQfCEtBOC0g",
+        "iv": "HYL1820K6KFGO",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "78373",
+        "url": "https://baddiehub.com/snowinnhouston-14/",
+        "date": "2026-12-28T15:27:50+00:00"
+      }
+    },
+    {
+      "id": "video1821",
+      "title": "Yasmina Khan",
+      "thumb": "assets/thumb/video1821.webp",
+      "views": "275.2K",
+      "duration": "12:24",
+      "video": {
+        "provider": "videy",
+        "encrypted": "ZjtaH1lUWAE4EWAhNTFlVURaXVgoPSktYjQ2KBgeCEtBOC0g",
+        "iv": "HYL18217KRZLO",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "78370",
+        "url": "https://baddiehub.com/yasmina-khan-34/",
+        "date": "2026-12-28T15:27:46+00:00"
+      }
+    },
+    {
+      "id": "video1822",
+      "title": "Anissa Miller",
+      "thumb": "assets/thumb/video1822.webp",
+      "views": "873.9K",
+      "duration": "26:07",
+      "video": {
+        "provider": "videy",
+        "encrypted": "cTNfHAJRXy0hKmUmOiZtUEdaXVgoPSkoZTshIB0dCEtBOC0g",
+        "iv": "HYL18222CEUKJ",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "78367",
+        "url": "https://baddiehub.com/anissa-miller-14/",
+        "date": "2026-12-28T15:27:41+00:00"
+      }
+    },
+    {
+      "id": "video1823",
+      "title": "cutefruit18",
+      "thumb": "assets/thumb/video1823.webp",
+      "views": "196.1K",
+      "duration": "9:04",
+      "video": {
+        "provider": "videy",
+        "encrypted": "ZyleHFkIL2ArHSM4Nn07RlpdWCg9KVBgOTEwdhwIS0E4LSA=",
+        "iv": "HYL1823YSUWN2",
+        "ver": 1
+      },
+      "source": {
+        "site_id": "78364",
+        "url": "https://baddiehub.com/cutefruit18-11/",
+        "date": "2026-12-28T15:27:34+00:00"
+      }
+    },
     {
       "id": "video1804",
       "title": "Willow Ryder",
